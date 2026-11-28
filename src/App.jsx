@@ -31,13 +31,13 @@ function App() {
         <Route path="/" element={<Catalogo />} />
         <Route path="/producto/:id" element={<ProductoDetalle />} />
 
-        {/* Solo sin sesión */}
+        {/* Solo sin sesión s*/}
         <Route element={<RutaInvitado />}>
           <Route path="/login" element={<Login />} />
           <Route path="/registro" element={<Registro />} />
         </Route>
 
-        {/* Cliente con sesión */}
+        {/* Sesión sin cliente */}
         <Route element={<RutaProtegida soloCliente />}>
           <Route path="/carrito" element={<Carrito />} />
           <Route path="/checkout" element={<Checkout />} />
