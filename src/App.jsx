@@ -31,7 +31,7 @@ function App() {
         <Route path="/" element={<Catalogo />} />
         <Route path="/producto/:id" element={<ProductoDetalle />} />
 
-        {/* Solo sin sesión s*/}
+        {/*Solo sesión s*/}
         <Route element={<RutaInvitado />}>
           <Route path="/login" element={<Login />} />
           <Route path="/registro" element={<Registro />} />
