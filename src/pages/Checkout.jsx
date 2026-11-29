@@ -11,7 +11,7 @@ import { crearDireccion, obtenerDirecciones } from '../services/addressService.j
 import { crearPedido } from '../services/orderService.js'
 import { METODOS_PAGO } from '../utils/constantes.js'
 import { formatoMoneda } from '../utils/formato.js'
-
+// Checkout: el cliente elige dirección y método de pago, y se crea el pedido.
 function Checkout() {
   const { carrito, cargando: cargandoCarrito, limpiarCarrito, recargar: recargarCarrito } = useCart()
   const mostrarAviso = useToast()
