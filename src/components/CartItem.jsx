@@ -15,7 +15,9 @@ function CartItem({ item, procesando, onCambiarCantidad, onEliminar }) {
         <span>{formatoMoneda(item.precio)} c/u · Stock: {item.stock}</span>
         {!item.disponible && (
           <span className="texto-error">
-            {item.stock === 0 ? 'Este producto se agotó. Quítalo para continuar.' : `Solo hay ${item.stock} disponibles. Ajusta la cantidad.`}
+            {item.stock === 0 && 'Este producto se agotó. Quítalo para continuar.'}
+            {item.stock > 0 && item.cantidad > item.stock && `Solo hay ${item.stock} disponibles. Ajusta la cantidad.`}
+            {item.stock > 0 && item.cantidad <= item.stock && 'Este producto ya no está disponible. Quítalo para continuar.'}
           </span>
         )}
       </div>
