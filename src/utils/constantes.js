@@ -9,7 +9,7 @@ export const ESTADOS_PEDIDO = ['Pendiente', 'Pagado', 'Enviado', 'Entregado', 'C
 export const SIGUIENTES_ESTADOS = {
   Pendiente: ['Pagado', 'Cancelado'],
   Pagado: ['Enviado', 'Cancelado'],
-  Enviado: ['Entregado', 'Cancelado'],
+  Enviado: ['Entregado'],
   Entregado: [],
   Cancelado: [],
 }
